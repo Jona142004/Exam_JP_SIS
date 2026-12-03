@@ -33,5 +33,5 @@ curl "http://localhost:8000/subtotal?cantidad=3&precio=4"
 # Prueba otros valores
 ```bash
 curl "http://localhost:8000/subtotal?cantidad=5&precio=6"
-
+```
 ![alt text](image-2.png)
