@@ -29,9 +29,18 @@ docker compose up --build
 ```bash
 curl "http://localhost:8000/subtotal?cantidad=3&precio=4"
 ```
+
+
+
+
 ![alt text](image-1.png)
 # Prueba otros valores
 ```bash
 curl "http://localhost:8000/subtotal?cantidad=5&precio=6"
 ```
 ![alt text](image-2.png)
+
+
+## explain\
+
+Tome como referencia el trabajo en clase para estructura de app.py y la conf de docker igual pero aplicando para este no pude explicar el flujo de como funciona pero recibe la entrada y se creo los dos servicios.
